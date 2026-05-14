@@ -1,0 +1,8 @@
+{
+  "name": "c4MCS",
+  "description": "A comprehensive web-based management panel for Minecraft Bedrock Dedicated Servers with version switching, mod management, and advanced world tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

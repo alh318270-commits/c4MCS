@@ -1,0 +1,26 @@
+# Bedrock Server Config
+# Created by Bedrock Server Master
+
+# Port and Network
+server-name=Dedicated Server
+server-port=19132
+server-portv6=19133
+online-mode=true
+
+# World
+level-name=Bedrock level
+level-seed=
+gamemode=survival
+difficulty=easy
+allow-cheats=false
+
+# Performance
+max-players=10
+view-distance=32
+tick-distance=4
+player-idle-timeout=30
+max-threads=8
+
+# Security
+allow-list=false
+default-player-permission-level=member
